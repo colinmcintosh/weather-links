@@ -53,7 +53,7 @@ Websites/links listed below should be free and don't require a login unless othe
 - [SPC Current Convective Watches](https://www.spc.noaa.gov/products/watch/)
 - [NWS Alerts Map](https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOiJuYXRpb25hbCIsImNlbnRlciI6Wy05Ni4xMTMsMzkuMTY2XSwiem9vbSI6NCwibGF5ZXIiOiJjcmVmX3FjZCIsInRyYW5zcGFyZW50Ijp0cnVlLCJhbGVydHNPdmVybGF5Ijp0cnVlfSwiYmFzZSI6InN0YW5kYXJkIiwiY291bnR5IjpmYWxzZSwiY3dhIjpmYWxzZSwic3RhdGUiOmZhbHNlLCJtZW51Ijp0cnVlLCJzaG9ydEZ1c2VkT25seSI6ZmFsc2V9#/) (New)
 - [NWS Watch, Warning, Advisory Display](https://www.spc.noaa.gov/products/wwa/) (Old)
-- [NWS Weather Alerts by State](https://alerts.weather.gov/) (scroll down)
+- [NWS Active Alerts by State](https://api.weather.gov/alerts/active?area=CA) (NWS API, JSON; swap the area code for other states)
 - [NWS Weather & Hazards Data Viewer](http://www.wrh.noaa.gov/map/?&zoom=5&scroll_zoom=false&center=37.59682400108367,-98.6572265625&boundaries=false,false,false,false,false,false,false,false,false&tab=observation&hazard=true&hazard_type=all&hazard_opacity=60&elements=temp,wind,gust&temp_filter=-80,130&gust_filter=0,150&rh_filter=0,100&elev_filter=-300,14000&precip_filter=0.01,18&obs_popup=false&obs_density=60&obs_provider=ALL)
 
 ## Forecast Models
@@ -67,7 +67,7 @@ Websites/links listed below should be free and don't require a login unless othe
 
 ## Surface Maps
 - [NOAA Current Surface Map](https://www.wpc.ncep.noaa.gov/html/sfc-zoom.php)
-- [NWS Current Surface Maps](https://www.weather.gov/oun/sfcmaps)
+- [NWS Current Surface Maps](https://www.weather.gov/oun/currentconditions) (Select the 'Surface Maps' tab)
 - [OPC Unified Surface Analysis](https://ocean.weather.gov/unified_analysis.php)
 - [NWS Surface Temperature](https://www.wrh.noaa.gov/map/?&zoom=5&scroll_zoom=false&center=37.59682400108367,-98.6572265625&boundaries=false,false,false,false,false,false,false,false,false&tab=layers&obs=true&obs_type=air_temp&obs_popup=false&obs_density=60&obs_provider=ALL) (NWS Weather & Hazards Data Viewer)
 
@@ -96,7 +96,7 @@ Websites/links listed below should be free and don't require a login unless othe
 - [NHC Latest Satellite Imagery](https://www.nhc.noaa.gov/satellite.php)
 - [NASA Worldview](https://worldview.earthdata.nasa.gov/?v=-125.90494646571905,35.44708071161813,-115.5279995774611,40.70446356867694)
 - [NOAA Satellite Messages](https://www.ospo.noaa.gov/Operations/messages.html) (Operations Messages & Status)
-- [MODIS Image of the Day](https://modis.gsfc.nasa.gov/gallery/showall.php)
+- [NASA Earth Observatory Image of the Day](https://science.nasa.gov/earth/earth-observatory/image-of-the-day/)
 
 ## Drought
 - [U.S. Drought Monitor](https://droughtmonitor.unl.edu/)
@@ -112,10 +112,10 @@ Websites/links listed below should be free and don't require a login unless othe
     [[Day 2](https://www.spc.noaa.gov/products/fire_wx/fwdy2.html)]
     [[Day 3-8](https://www.spc.noaa.gov/products/exper/fire_wx/)]
 - [HRRR-Smoke Hourly Forecast Graphics (Experimental)](https://rapidrefresh.noaa.gov/hrrr/HRRRsmoke/Welcome.cgi?dsKey=hrrr_smoke_jet&domain=t4)
-- [NIFC Significant Wildland Fire Potential Summary (Seasonal)](https://www.predictiveservices.nifc.gov/outlooks/monthly_seasonal_outlook.pdf)
-- [NIFC Significant Wildland Fire Potential Outlook (This Month)](https://www.predictiveservices.nifc.gov/outlooks/month1_outlook.png)
-- [NIFC Significant Wildland Fire Potential Outlook (Month 2)](https://www.predictiveservices.nifc.gov/outlooks/month2_outlook.png)
-- [NIFC Significant Wildland Fire Potential Outlook (Month 3)](https://www.predictiveservices.nifc.gov/outlooks/month3_outlook.png)
+- [NIFC Significant Wildland Fire Potential Summary (Seasonal)](https://www.nifc.gov/nicc-files/predictive/outlooks/monthly_seasonal_outlook.pdf)
+- [NIFC Significant Wildland Fire Potential Outlook (This Month)](https://www.nifc.gov/nicc-files/predictive/outlooks/month1_outlook.png)
+- [NIFC Significant Wildland Fire Potential Outlook (Month 2)](https://www.nifc.gov/nicc-files/predictive/outlooks/month2_outlook.png)
+- [NIFC Significant Wildland Fire Potential Outlook (Month 3)](https://www.nifc.gov/nicc-files/predictive/outlooks/month3_outlook.png)
 - [CalFIRE Fire Season Incident Overview](https://www.fire.ca.gov/incidents/)
 - [NWCG InciWeb Incident Information System](https://inciweb.nwcg.gov/)
 - [NIFC FTP Server](https://ftp.wildfire.gov/)
@@ -129,9 +129,10 @@ Websites/links listed below should be free and don't require a login unless othe
 - [ALERTCalifornia Cameras](https://cameras.alertcalifornia.org/) (formerly AlertWildfire)
   - [Greater Tahoe](https://cameras.alertcalifornia.org/?pos=39.09,-120.03,9)
   - [South & East Bay](https://cameras.alertcalifornia.org/?pos=37.45,-121.85,10)
+- [ALERTWest Cameras](https://alertwest.live/cameras) (Nevada & the rest of the West, also formerly AlertWildfire)
+  - [ALERTNevada](https://alertnevada.live/cameras) (Nevada side of Tahoe, including Heavenly)
 - [Caltrans CCTV Map](https://cwwp2.dot.ca.gov/vm/iframemap.htm)
 - [CastroCam](https://castrocam.net/)
-- [Dolores Park (DoloCam)](https://www.dolocam.com/)
 - [Farallon Islands](https://www.calacademy.org/farallones)
 - [FogCam](https://www.fogcam.org/)
 - [Is It Foggy](https://isitfoggy.com/)
@@ -152,6 +153,9 @@ Websites/links listed below should be free and don't require a login unless othe
 
 ## Lake Tahoe
 - [NWS Reno Area Forecast Discussion](https://www.weather.gov/wrh/TextProduct?product=AFDREV&glossary=on)
+- Wildfire cameras:
+    [[ALERTCalifornia (CA side)](https://cameras.alertcalifornia.org/?pos=39.09,-120.03,9)]
+    [[ALERTNevada (NV side, including Heavenly)](https://alertnevada.live/cameras)]
 - [Caltrans QuickMap](https://quickmap.dot.ca.gov/) (Chain controls, road conditions, closures, & cameras)
 - [Caltrans Current Highway Conditions](https://roads.dot.ca.gov/) (Chain control text reports by highway)
     [[I-80](https://roads.dot.ca.gov/?roadnumber=80)]
@@ -207,7 +211,7 @@ Websites/links listed below should be free and don't require a login unless othe
 - [Dual-Polarization Radar Principles and System Operations](https://training.weather.gov/wdtd/courses/dualpol/documents/DualPolRadarPrinciples.pdf)
 
 #### Satellite
-- [CIMSS ABI Quick Guides](http://cimss.ssec.wisc.edu/goes/GOESR_QuickGuides.html) (GOES Satellite Bands)
+- [CIMSS ABI Quick Guides](https://cimss.ssec.wisc.edu/goes/GOESR_QuickGuides.html) (GOES Satellite Bands)
 - [CIRA Satellite Imagery Quick Guides](https://rammb.cira.colostate.edu/training/visit/quick_guides/) (includes many CIMSS guides)
 
 ## Glossary & Acronyms
