@@ -19,6 +19,7 @@ Websites/links listed below should be free and don't require a login unless othe
 - [Camera Feeds](#camera-feeds)
 - [Aircraft Reconnaissance](#aircraft-reconnaissance)
 - [Marine](#marine)
+- [Lake Tahoe](#lake-tahoe)
 - [Sun](#sun)
 - [Historical Climate Data](#historical-climate-data)
 - [Data Analysis Tools](#data-analysis-tools)
@@ -43,14 +44,14 @@ Websites/links listed below should be free and don't require a login unless othe
 - [CPC Outlook](https://www.cpc.ncep.noaa.gov/) (6 days - 3 months)
 - [WPC Winter Weather Forecast](https://www.wpc.ncep.noaa.gov/wwd/winter_wx.shtml)
 - [NHC Forecast](https://www.nhc.noaa.gov/gtwo.php?basin=atlc&fdays=5)
-  - Atlantic hurricane season is June to Novemeber
+  - Atlantic hurricane season is June to November
   - Eastern Pacific hurricane season is May to November
 - [OpenSnow](https://opensnow.com/dailysnow) **(Paid)**
 - [Forecast Lab YouTube](https://www.youtube.com/channel/UCA6mm30VIccQaYjABLaQ6Eg)
 
 ### Watches, Warnings, Advisories, & Hazards
 - [SPC Current Convective Watches](https://www.spc.noaa.gov/products/watch/)
-- [NWS Alerts Map](https://www.weather.gov/) (New)
+- [NWS Alerts Map](https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOiJuYXRpb25hbCIsImNlbnRlciI6Wy05Ni4xMTMsMzkuMTY2XSwiem9vbSI6NCwibGF5ZXIiOiJjcmVmX3FjZCIsInRyYW5zcGFyZW50Ijp0cnVlLCJhbGVydHNPdmVybGF5Ijp0cnVlfSwiYmFzZSI6InN0YW5kYXJkIiwiY291bnR5IjpmYWxzZSwiY3dhIjpmYWxzZSwic3RhdGUiOmZhbHNlLCJtZW51Ijp0cnVlLCJzaG9ydEZ1c2VkT25seSI6ZmFsc2V9#/) (New)
 - [NWS Watch, Warning, Advisory Display](https://www.spc.noaa.gov/products/wwa/) (Old)
 - [NWS Weather Alerts by State](https://alerts.weather.gov/) (scroll down)
 - [NWS Weather & Hazards Data Viewer](http://www.wrh.noaa.gov/map/?&zoom=5&scroll_zoom=false&center=37.59682400108367,-98.6572265625&boundaries=false,false,false,false,false,false,false,false,false&tab=observation&hazard=true&hazard_type=all&hazard_opacity=60&elements=temp,wind,gust&temp_filter=-80,130&gust_filter=0,150&rh_filter=0,100&elev_filter=-300,14000&precip_filter=0.01,18&obs_popup=false&obs_density=60&obs_provider=ALL)
@@ -125,11 +126,11 @@ Websites/links listed below should be free and don't require a login unless othe
 - [PurpleAir](https://www.purpleair.com/map?opt=1/i/mAQI/a0/cC1&select=64383#12.67/37.7723/-122.43994)
 
 ## Camera Feeds
-- [Alert Wildfire Cameras](http://www.alertwildfire.org)
-  - [Greater Tahoe CA-NV](http://www.alertwildfire.org/tahoe/index.html?camera=Axis-Heavenly&v=fd40740)
-  - [South & East Bay](http://www.alertwildfire.org/southeastbay/index.html?v=fd40740)
+- [ALERTCalifornia Cameras](https://cameras.alertcalifornia.org/) (formerly AlertWildfire)
+  - [Greater Tahoe](https://cameras.alertcalifornia.org/?pos=39.09,-120.03,9)
+  - [South & East Bay](https://cameras.alertcalifornia.org/?pos=37.45,-121.85,10)
 - [Caltrans CCTV Map](https://cwwp2.dot.ca.gov/vm/iframemap.htm)
-- [CastroCam](https://castrocam.net/hd/)
+- [CastroCam](https://castrocam.net/)
 - [Dolores Park (DoloCam)](https://www.dolocam.com/)
 - [Farallon Islands](https://www.calacademy.org/farallones)
 - [FogCam](https://www.fogcam.org/)
@@ -142,24 +143,39 @@ Websites/links listed below should be free and don't require a login unless othe
 ## Aircraft Reconnaissance
 - [NHC Aircraft Reconnaissance](https://www.nhc.noaa.gov/recon.php)
 - NHC Plan of the Day: [[Today](https://www.nhc.noaa.gov/text/MIAREPRPD_last.shtml)] [[Tomorrow](https://www.nhc.noaa.gov/text/MIAREPRPD.shtml)]
-  - For explanation see Sec 5.5.1.2. of the [National Hurricane Operations Plan](https://www.icams-portal.gov/publications/nhop/2020_nhop.pdf) (Page 5-7)
+  - For explanation see Sec 5.5.1.2. of the [National Hurricane Operations Plan](https://www.icams-portal.gov/resources/icams/related_documents/2026_nhop.pdf) (Page 5-15)
 - [Tropical Tidbits Recent Missions](https://www.tropicaltidbits.com/recon/)
 
 ## Marine
 - [NOAA National Data Buoy Center](https://www.ndbc.noaa.gov/)
 - [NOAA Tide Predictions](https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290)
 
+## Lake Tahoe
+- [NWS Reno Area Forecast Discussion](https://www.weather.gov/wrh/TextProduct?product=AFDREV&glossary=on)
+- [Caltrans QuickMap](https://quickmap.dot.ca.gov/) (Chain controls, road conditions, closures, & cameras)
+- [Caltrans Current Highway Conditions](https://roads.dot.ca.gov/) (Chain control text reports by highway)
+    [[I-80](https://roads.dot.ca.gov/?roadnumber=80)]
+    [[US-50](https://roads.dot.ca.gov/?roadnumber=50)]
+    [[SR-89](https://roads.dot.ca.gov/?roadnumber=89)]
+- [CDEC Snow](https://cdec.water.ca.gov/snow/current/snow/index.html) (California Data Exchange Center)
+  - [Truckee River & Lake Tahoe Snow Sensor Plots](https://cdec.water.ca.gov/snow/current/snow/pillowplots/Truckee.html)
+  - [Daily Snow Sensor Summary](https://cdec.water.ca.gov/reportapp/javareports?name=PAGE6) (Statewide snow water equivalent)
+- NRCS SNOTEL Stations:
+    [[Echo Peak](https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=463)]
+    [[Carson Pass](https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=1067)]
+    [[Heavenly Valley](https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=518)]
+
 ## Sun
-- [EPA Hourly UV Index](https://enviro.epa.gov/enviro3/uv_hourly?zipcode=94131&city_name=&state_code=&minx=&maxx=&miny=&maxy=)
+- [EPA UV Index](https://enviro.epa.gov/envirofacts/uv/search/results/zipcode/94131) (Daily & hourly tabs for 94131)
 - [NWS Daily UV Index](https://forecast.weather.gov/product.php?site=MTR&issuedby=CAC&product=UVI&format=CI&version=1&glossary=0)
 - [Gaisma Sunrise & Sunset](https://www.gaisma.com/en/location/san-francisco-california.html)
-- [NOAA Solar Calculator](https://www.esrl.noaa.gov/gmd/grad/solcalc/table.php?lat=37.77&lon=-122.42&year=2021) (Sunrise & Sunset)
+- [NOAA Solar Calculator](https://gml.noaa.gov/grad/solcalc/table.php?lat=37.77&lon=-122.42&year=2026) (Sunrise & Sunset)
 - [SunCalc](https://www.suncalc.org/)
 
 ## Historical Climate Data
 - [NCDC Home](https://www.ncdc.noaa.gov/cdo-web/)
 - [NCDC Climate Data Access](https://www.ncdc.noaa.gov/data-access/quick-links)
-- [NWS Record Event Reports](https://w2.weather.gov/climate/index.php?wfo=mtr) (Click on 'Record Event Report' in Product table)
+- [NWS Bay Area Climate](https://www.weather.gov/wrh/climate?wfo=mtr) (NOWData, local records, & climate summaries)
 
 ## Data Analysis Tools
 - [NOAA Weather and Climate Toolkit](https://www.ncdc.noaa.gov/wct/index.php) (Download/Windows/Mac/Linux)
@@ -184,7 +200,7 @@ Websites/links listed below should be free and don't require a login unless othe
 #### General
 - [How to Read Surface Weather Maps](https://www.weather.gov/jetstream/wxmaps)
 - [Weather Prediction Education and Resources (Jeff Haby)](http://www.theweatherprediction.com/)
-- [MetEd](https://www.meted.ucar.edu/training_detail.php)
+- [MetEd Course Catalog](https://learn.meted.ucar.edu/#/catalog) (Free account required to take courses)
 
 #### Radar
 - [Dual-Pol Radar Decision Aid Flipchart](http://www.wdtb.noaa.gov/courses/dualpol/Outreach/DualPol-Flipchart.pdf)
@@ -199,7 +215,7 @@ Websites/links listed below should be free and don't require a login unless othe
 - CIMSS = Cooperative Institute for Meteorological Satellite Studies
 - CIRA = Cooperative Institute for Research in the Atmosphere
 - CPC = Climate Prediction Center
-- ECWMF = European Centre for Medium-Range Weather Forecasts
+- ECMWF = European Centre for Medium-Range Weather Forecasts
 - EPA = Environmental Protection Agency
 - GEFS = Global Ensemble Prediction System
 - GEM = Global Environmental Multiscale Model
